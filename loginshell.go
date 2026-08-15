@@ -21,6 +21,8 @@ func Shell() (string, error) {
 		return NixShell()
 	case "freebsd":
 		return NixShell()
+	case "netbsd":
+		return NixShell()
 	case "android":
 		return AndroidShell()
 	case "darwin":
